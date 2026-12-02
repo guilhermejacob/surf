@@ -14,3 +14,4 @@
   project.
 * `BugReports` now points to the GitHub issues page.
 * Continuous integration moved from Travis CI to GitHub Actions.
+* Removed unused internal helper functions.
