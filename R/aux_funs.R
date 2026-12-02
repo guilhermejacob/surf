@@ -3,7 +3,7 @@
 #' @importFrom abind abind
 
 # adapted functions from survey and convey packages
-format.perc <- function (probs, digits) {
+format_perc <- function (probs, digits) {
   paste(format(100 * probs, trim = TRUE, scientific = FALSE,
                digits = digits), "%")
 }

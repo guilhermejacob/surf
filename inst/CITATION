@@ -2,9 +2,8 @@ year <- sub("-.*", "", meta$Date)
 note <- sprintf("R package version %s", meta$Version)
 txtVersion <- sprintf( "Guilherme Jacob (%1$s). surf: Survey-based Gross Flow Estimation. R package version %2$s.", year , meta$Version )
 
-citHeader("To cite the surf package in publications use one or more of:")
-
-citEntry( entry = "misc",
+bibentry( bibtype = "Misc",
+          header = "To cite the surf package in publications use one or more of:",
           title = "surf: Survey-based Gross Flow Estimation",
           author = person("Guilherme", "Jacob"),
           year = year ,
@@ -12,10 +11,12 @@ citEntry( entry = "misc",
           textVersion = txtVersion )
 
 
-citEntry( entry="Unpublished",
-          year = year,
-          note = "Projeto de dissertação" ,
-          author = person("Guilherme", "Jacob") ,
-          title = "Estimação de fluxos de situação ocupacional usando a PNAD Contínua",
-          textVersion="Guilherme Jacob (2020). Estimação de fluxos de situação ocupacional usando a PNAD Contínua. Projeto de dissertação. Escola Nacional de Ciências Estatísticas/Instituto Brasileiro de Geografia e Estatística." )
-
+bibentry( bibtype = "MastersThesis",
+          author = person("Guilherme Anthony Pinheiro", "Jacob") ,
+          title = "Estimação de fluxos de situação ocupacional com a PNAD Contínua",
+          school = "Escola Nacional de Ciências Estatísticas, Instituto Brasileiro de Geografia e Estatística",
+          address = "Rio de Janeiro",
+          year = "2021",
+          type = "Dissertação (Mestrado em População, Território e Estatísticas Públicas)",
+          url = "https://ence.ibge.gov.br/images/ence/doc/mestrado/dissertacoes/2021/GuilhermeJacob.pdf",
+          textVersion = "Guilherme Anthony Pinheiro Jacob (2021). Estimação de fluxos de situação ocupacional com a PNAD Contínua. Dissertação (Mestrado em População, Território e Estatísticas Públicas). Escola Nacional de Ciências Estatísticas, Instituto Brasileiro de Geografia e Estatística, Rio de Janeiro. https://ence.ibge.gov.br/images/ence/doc/mestrado/dissertacoes/2021/GuilhermeJacob.pdf" )

@@ -443,7 +443,7 @@ svyflow <- function( x , design , model = c( "A","B","C","D") , ... ) {
   model <- match.arg( model , several.ok = FALSE )
 
   # test valid arguments
-  if ( class( x ) != "formula" ) stop( "x must be a formula." )
+  if ( !inherits( x , "formula" ) ) stop( "x must be a formula." )
   if ( length( as.character( x ) ) != 2 ) stop( "x must be a one-sided formula." )
   if ( length( ( strsplit( as.character( x )[[2]] , " \\+ " ) )[[1]] ) != 2 ) stop("only two-way tables at the moment.")
   if ( ncol( attr( terms( x ) , "factors" ) ) != 2 ) stop("only two-way tables at the moment.")

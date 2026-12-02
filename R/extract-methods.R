@@ -40,7 +40,7 @@ confint.svymstat <- function(object , parm , level = 0.95, df = Inf, ...) {
   pnames <- names( coef.mat )
   a <- (1 - level)/2
   a <- c(a, 1 - a)
-  pct <- format.perc(a, 3)
+  pct <- format_perc(a, 3)
   fac <- qt(a, df = df)
   ses <- SE( object )
   ci.mat <- sweep( ses %o% fac , 1:2 , coef.mat , "+" )
