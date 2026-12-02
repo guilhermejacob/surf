@@ -8,20 +8,15 @@ Description: Estimation of gross flows under non-response and complex sampling d
     It estimates the gross flows process under non-response by modelling the observable cross-tabulation counts as a two-stage Markov Chain process, combining (1) the unobservable Markov Chain describing the transition of states; and (2) the non-response process, given by the initial response probabilities and the response/non-response transition probabilities.
 BugReports: https://github.com/guilhermejacob/surf/issues
 Depends:
-    R (>= 3.5.0),
-    stats,
-    Matrix
+    R (>= 3.5.0)
 Imports:
+    stats,
     numDeriv,
     survey,
-    MASS,
-    abind
+    MASS
 License: GPL-3
 LazyData: true
 Suggests:
-    testthat,
-    sampling,
-    rmarkdown, 
-    knitr
+    testthat
 RoxygenNote: 7.1.1
 Encoding: UTF-8

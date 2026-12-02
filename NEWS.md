@@ -15,3 +15,6 @@
 * `BugReports` now points to the GitHub issues page.
 * Continuous integration moved from Travis CI to GitHub Actions.
 * Removed unused internal helper functions.
+* Removed unused dependencies: 'Matrix' and 'abind' (no longer imported),
+  'sampling', 'knitr' and 'rmarkdown' (no longer suggested). 'stats' moved
+  from Depends to Imports.
